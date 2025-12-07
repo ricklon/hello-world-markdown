@@ -28,6 +28,28 @@ To preview a specific file:
 grip test-features.md
 ```
 
+## Process to Markdown Generator
+
+Generate a markdown page with information about all running processes on your system.
+
+### Running the Script
+
+```bash
+python process_to_markdown.py
+```
+
+This will create `PROCESSES.md` containing:
+
+- A table of all running processes with PID, name, CPU%, memory%, and status
+- System summary with CPU and memory information
+- Processes sorted by memory usage
+
+You can then preview the generated file with Grip:
+
+```bash
+grip PROCESSES.md
+```
+
 ## Test Files
 
 This repository includes test markdown files to demonstrate various GitHub-flavored markdown features:
