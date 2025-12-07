@@ -21,3 +21,18 @@ grip
 ```
 
 Then open your browser to `http://localhost:6419` to view the rendered markdown.
+
+To preview a specific file:
+
+```bash
+grip test-features.md
+```
+
+## Test Files
+
+This repository includes test markdown files to demonstrate various GitHub-flavored markdown features:
+
+- [test-index.md](test-index.md) - Index of all test files
+- [test-features.md](test-features.md) - Basic markdown features
+- [test-code.md](test-code.md) - Syntax highlighting examples
+- [test-advanced.md](test-advanced.md) - Advanced markdown features
